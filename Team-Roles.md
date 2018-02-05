@@ -4,6 +4,7 @@ Welcome to the Cracking_the_resume wiki!
 * **Yongji**: Designing Login/Homepage and Create Account Page or Sign in to existing page
 
 # Back-end Roles : 
+Framework: Noje.js
 * **Sravanika**: 
     * User authentication
     * Write queries to retrieve user information from the database
