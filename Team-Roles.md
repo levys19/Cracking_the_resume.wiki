@@ -6,10 +6,10 @@ Welcome to the Cracking_the_resume wiki!
 # Back-end Roles : 
 * **Sravanika**: 
     * User authentication
-    * write queries to retrieve user information from the database
+    * Write queries to retrieve user information from the database
 * **Levy**:
     * Manage user notifications (an user gets an email when a comment or an upvote appears)
-    * uploading each user’s resume to the web app (pdf format) 
+    * Uploading each user’s resume to the web app (pdf format) 
 * **Shally**: 
     * Maintaining database - Mongo.db(non -relational)
     * Keep track of user accounts, Upvote & downvotes and Comments
