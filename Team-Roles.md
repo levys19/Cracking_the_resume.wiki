@@ -1,7 +1,12 @@
 Welcome to the Cracking_the_resume wiki!
 # Front-end Roles :
-* **Liesel**: Designing Resume viewing page and User profile page
-* **Yongji**: Designing Login/Homepage, Create Account page and Sign in to Existing Account page
+* **Liesel**: 
+     * Designing Resume viewing page 
+     * User profile page
+* **Yongji**: 
+     * Designing Login/Homepage 
+     * Create Account page 
+     * Sign in to Existing Account page
 
 # Back-end Roles : 
 Framework: Noje.js
