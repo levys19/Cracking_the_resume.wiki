@@ -12,7 +12,7 @@ Welcome to the Cracking_the_resume wiki!
 Framework: Noje.js
 * **Sravanika**: 
     * User authentication- ensuring only the correct correct user with the correct password can enter sign in
-    * Write queries to retrieve user information from the database when needed
+    * Write database queries to retrieve user information when needed
 * **Levy**:
     * Manage user notifications (an user gets an email when a comment or an upvote appears) and also manage comments
     * Uploading each user’s resume to the web app and ensuring that it is in a pdf format
