@@ -11,7 +11,7 @@ Welcome to the Cracking_the_resume wiki!
 # Back-end Roles : 
 Framework: Noje.js
 * **Sravanika**: 
-    * User authentication for user accounts
+    * User authentication- ensuring only the correct correct user with the correct password can enter sign in
     * Write queries to retrieve user information from the database
 * **Levy**:
     * Manage user notifications (an user gets an email when a comment or an upvote appears) and also manage comments
@@ -19,4 +19,4 @@ Framework: Noje.js
     * Reviewing all submitted code 
 * **Shally**: 
     * Maintaining database with each user account - Mongo.db(non -relational)
-    * Keep track of user accounts, Upvote & downvotes and Comments
+    * Keep track of user accounts, Upvotes & downvotes and Comments
