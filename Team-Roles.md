@@ -9,7 +9,7 @@ Welcome to the Cracking_the_resume wiki!
      * Sign in to Existing Account page
 
 # Back-end Roles : 
-Framework: Noje.js
+Framework: Node.js
 * **Sravanika**: 
     * User authentication- ensuring only the correct correct user with the correct password can enter sign in
     * Write database queries to retrieve user information when needed
