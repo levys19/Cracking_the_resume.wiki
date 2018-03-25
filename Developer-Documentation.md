@@ -23,14 +23,17 @@ Step 3:
 
 Step 4:
 From the Cracking_the_resume directory, enter the cracking_the_resume directory (~/Cracking_the_resume/cracking_the_resume)
+
 `$ cd cracking_the_resume`
 
 Then run:
 `$ npm install`
+
 to download all the dependencies.
 
 Lastly run:
 `$npm start`
+
 to start the server
 Now, the web app can be launched in your local web browser on localhost:3000
 
@@ -45,6 +48,8 @@ On the backend, our web application is implemented in Node js with Express as th
 # Structure of the Code Base
 
 Once you clone the directory with the instructions provide above, go into the _cracking_the_resume_ directory. Inside the directory you will see four main directories: 
+
+Database: The name of the database is called `Cracking_The_Resume`. There is a collection called `users` inside the database. The users collection contains all the information about the users such as Firstname, Lastname, Email, username, and password. 
 
 _Models:_ 
 
