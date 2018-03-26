@@ -10,7 +10,8 @@ Step 1:
 Step2:
 * Install MongoDB on your local machine: https://www.mongodb.com/download-center?jmp=nav#atlas
 * Download the correct version based on your operating system.
-* To set up MongoDB, in the C drive, create a data folder and inside the data folder create a db folder. 
+* IN Windows: To set up MongoDB, in the C drive, create a data directory and inside the data directory create a db directory. Once you do this, run the command inside the bin directory
+`$mongod`
 
 Step 3: 
 * In your Mac (Mac) or Windows Terminal(Powershell):
@@ -35,7 +36,8 @@ Lastly run:
 `$npm start`
 
 to start the server
-Now, the web app can be launched in your local web browser on localhost:3000
+Now, the web app can be launched in your local web browser on locolhost:3000
+*Please make sure your mongod server is running, when you're running locolhost
 
 # Technologies we used: 
 
@@ -51,20 +53,22 @@ Once you clone the directory with the instructions provide above, go into the _c
 
 Database: The name of the database is called `Cracking_The_Resume`. There is a collection called `users` inside the database. The users collection contains all the information about the users such as Firstname, Lastname, Email, username, and password. 
 
-_Models:_ 
+_Models:_ This directory contains the schemas for users, resumes, comments, upvote, and downvote.
 
 _public:_ This directory contains stylesheets and the Javascript files that are used for the frontend. In the Express framework, it is necessary to put the stylesheets and Javascript files in this directory as they are static files. 
 
 _routes:_ This directory contains Javascript files which are the routes for each of the pages.
+* `index.js`: File where the index page is rendered and also contains information on how the login system is works with the passport library. 
+* `split.js`: Renders the split page
 
 _views:_ This directory contains all the ejs files which all the pages that are available for the web application. 
-account.ejs: 
-comments.ejs:
-homePage.ejs:
-resumeViewing.ejs:
-settings.ejs:
-signup.ejs
-split.ejs
+* account.ejs: 
+* comments.ejs:
+* homePage.ejs:
+* resumeViewing.ejs:
+* settings.ejs:
+* signup.ejs
+* split.ejs
 
 App.js: The app.js file located inside the craking_the_resume directory is the main run that the application will run on. 
 
