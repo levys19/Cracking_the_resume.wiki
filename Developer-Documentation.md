@@ -67,6 +67,9 @@ _views:_ This directory contains all the ejs files which all the pages that are 
 * `split.ejs`: Directs user to their own or other's resume.
 * `signUp.ejs`: User enter's information to sign up for an account.
 * `accounts.ejs`: View user's own resume and comments.
+* `resumeViewing.ejs`: View other user's resumes and comment on them.
+
+
 
 
 
