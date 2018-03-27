@@ -59,6 +59,8 @@ _public:_ This directory contains stylesheets and the Javascript files that are 
 _routes:_ This directory contains Javascript files which are the routes for each of the pages.
 * `index.js`: File where the index page is rendered and also contains information on how the login system is works with the passport library. 
 * `split.js`: Renders the split page
+* `accounts.js`: Renders the account page
+* `redirect.js`: Renders the redirect page, and also make a post request to get put the signup information in the database. It stores the users in the users collection and the resumes in the resumes collection (using the multer library).
 
 _views:_ This directory contains all the ejs files which all the pages that are available for the web application. 
 
