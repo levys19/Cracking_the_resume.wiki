@@ -10,8 +10,7 @@ Step 1:
 Step2:
 * Install MongoDB on your local machine: https://www.mongodb.com/download-center?jmp=nav#atlas
 * Download the correct version based on your operating system.
-* IN Windows: To set up MongoDB, in the C drive, create a data directory and inside the data directory create a db directory. Once you do this, run the command inside the bin directory
-`$mongod`
+* IN Windows: To set up MongoDB, in the C drive, create a data directory and inside the data directory create a db directory. Once you do this, run the command `$mongod` inside the C:/Program Files/MongoDB/Server/3.6/bin the bin directory
 
 Step 3: 
 * In your Mac (Mac) or Windows Terminal(Powershell):
@@ -62,14 +61,9 @@ _routes:_ This directory contains Javascript files which are the routes for each
 * `split.js`: Renders the split page
 
 _views:_ This directory contains all the ejs files which all the pages that are available for the web application. 
-* account.ejs: 
-* comments.ejs:
-* homePage.ejs:
-* resumeViewing.ejs:
-* settings.ejs:
-* signup.ejs
-* split.ejs
 
-App.js: The app.js file located inside the craking_the_resume directory is the main run that the application will run on. 
+App.js: The app.js file located inside the craking_the_resume directory is the main file that the application will run on. 
 
 Package.json: contains all the dependencies for the web application.  
+
+If you have any questions, please don't hesitate to contact us at https://gitter.im/Cracking_the_resume/Lobby
