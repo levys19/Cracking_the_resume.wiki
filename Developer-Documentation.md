@@ -52,7 +52,7 @@ Once you clone the directory with the instructions provide above, go into the _c
 
 Database: The name of the database is called `Cracking_The_Resume`. There is a collection called `users` inside the database. The users collection contains all the information about the users such as Firstname, Lastname, Email, username, and password. 
 
-_Models:_ This directory contains the schemas for users, resumes, comments, upvote, and downvote.
+_Models:_ This directory contains the schemas for users, resumes, comments, upvotes, and downvotes.
 
 _public:_ This directory contains stylesheets and the Javascript files that are used for the frontend. In the Express framework, it is necessary to put the stylesheets and Javascript files in this directory as they are static files. 
 
@@ -62,12 +62,12 @@ _routes:_ This directory contains Javascript files which are the routes for each
 * `accounts.js`: Renders the account page
 * `redirect.js`: Renders the redirect page, and also make a post request to get put the signup information in the database. It stores the users in the users collection and the resumes in the resumes collection (using the multer library).
 
-_views:_ This directory contains all the ejs files which all the pages that are available for the web application. 
+_views:_ This directory contains all the ejs files with all the pages that are available for the web application. 
 * `homepage.ejs`: Home page for user login and sign up options.
 * `split.ejs`: Directs user to their own or other's resume.
 * `signUp.ejs`: User enter's information to sign up for an account.
-* `accounts.ejs`: View user's own resume and comments.
-* `resumeViewing.ejs`: View other user's resumes and comment on them.
+* `accounts.ejs`: View user's own resume and likes, dislikes and comments.
+* `resumeViewing.ejs`: View other user's resumes and like, dislike and comment on them.
 * `redirect.ejs`: Alerts user upon successfully registering, allows them to log in with their account.
 * `settings.ejs`: Allows user to update their current email or password.
 
