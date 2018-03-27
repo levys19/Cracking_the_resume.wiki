@@ -68,6 +68,10 @@ _views:_ This directory contains all the ejs files which all the pages that are 
 * `signUp.ejs`: User enter's information to sign up for an account.
 * `accounts.ejs`: View user's own resume and comments.
 * `resumeViewing.ejs`: View other user's resumes and comment on them.
+* `redirect.ejs`: Alerts user upon successfully registering, allows them to log in with their account.
+* `settings.ejs`: Allows user to update their current email or password.
+
+
 
 
 
