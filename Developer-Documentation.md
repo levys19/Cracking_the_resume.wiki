@@ -63,6 +63,13 @@ _routes:_ This directory contains Javascript files which are the routes for each
 * `redirect.js`: Renders the redirect page, and also make a post request to get put the signup information in the database. It stores the users in the users collection and the resumes in the resumes collection (using the multer library).
 
 _views:_ This directory contains all the ejs files which all the pages that are available for the web application. 
+* `homepage.ejs`: Home page for user login and sign up options.
+* `split.ejs`: Directs user to their own or other's resume.
+* `signUp.ejs`: User enter's information to sign up for an account.
+* `accounts.ejs`: View user's own resume and comments.
+
+
+
 
 App.js: The app.js file located inside the craking_the_resume directory is the main file that the application will run on. 
 
