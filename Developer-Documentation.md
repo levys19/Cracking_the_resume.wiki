@@ -81,8 +81,8 @@ _views:_ This directory contains all the ejs files with all the pages that are a
 
 
 
-App.js: The app.js file located inside the craking_the_resume directory is the main file that the application will run on. 
+`App.js:` The app.js file located inside the craking_the_resume directory is the main file that the application will run on. 
 
-Package.json: contains all the dependencies for the web application.  
+`Package.json:` contains all the dependencies for the web application.  
 
 If you have any questions, please don't hesitate to contact us at https://gitter.im/Cracking_the_resume/Lobby
