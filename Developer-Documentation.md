@@ -47,7 +47,7 @@ The frontend of our web application is written in ejs (templating engine), CSS, 
 On the backend, our web application is implemented in Node js with Express as the web framework. We also used MongoDB to set up our database. For more information on MongoDB, please visit: https://docs.mongodb.com/manual/
 
 ## Deployment:
-We host our web application on Amazon web services EC2 instances. It uses an ubuntu server and you can visit our website at reschk.me
+We host our web application on Amazon web services EC2 instances. It uses an ubuntu server and you can visit our website at http://reschk.me
 
 # Structure of the Code Base
 
