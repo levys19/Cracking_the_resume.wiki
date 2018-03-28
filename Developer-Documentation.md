@@ -56,6 +56,8 @@ Once you clone the directory with the instructions provide above, go into the _c
 Database: The name of the database is called `Cracking_The_Resume`. There is a collection called `users` inside the database. The users collection contains all the information about the users such as Firstname, Lastname, Email, username, and password. 
 
 _Models:_ This directory contains the schemas for users, resumes, comments, upvotes, and downvotes.
+* `user.js`: This file contains the UserSchema 
+* `resumes.js`: This file contains the resume schema that links to the rink
 
 _public:_ This directory contains stylesheets and the Javascript files that are used for the frontend. In the Express framework, it is necessary to put the stylesheets and Javascript files in this directory as they are static files. 
 
