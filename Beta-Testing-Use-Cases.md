@@ -1,9 +1,13 @@
 **USE CASES**
 
 Registration:
+
+
 As a user of Cracking The Resume, I can go to https://reschk.me and click on the Sign Up button located on the right side of the home page which will redirect me to a form page where I will fill out my First name, Last name, valid email address, username, password, major, job status, upload a valid resume (in PNG format only) and click the Sign Up button to create an account. 
 
 Like/dislike: 
+
+
 As a reviewer, on the resumeViewing page, I can view other resumes and click on a resume of my choice and upvote or downvote the resume by clicking on the thumbs up or thumbs down button located on the right side of the resume above the comment section.
 
 Comment: 
