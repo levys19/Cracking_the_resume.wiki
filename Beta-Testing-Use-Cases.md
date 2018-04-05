@@ -25,7 +25,10 @@ The target is to test the registration feature of creating a user account for Cr
 
 ### Testing Procedure:
 
-On the Cracking the Resume homepage, locate and click on the “Sign Up” button located on the right side of the page, under the login section. The button will appear as a rectangular box with the words “Sign Up” in it. Upon clicking this button, you will be taken you to a different page that contains a form for the user to fill out his/her information. In this sign up page, fill out and complete every single input field and click the sign up button on the bottom of the form.
+* On the Cracking the Resume homepage, locate and click on the “Sign Up” button located on the right side of the page, under the login section. 
+* The button will appear as a rectangular box with the words “Sign Up” in it.
+* Upon clicking this button, you will be taken you to a different page that contains a form for the user to fill out his/her information. 
+* In this sign up page, fill out and complete every single input field and click the sign up button on the bottom of the form.
 
 ### Expected Outcome: 
 
@@ -37,9 +40,12 @@ After following the testing procedure, the page should now show in big text: “
 The target is to test the commenting system on Cracking the Resume web application. 
 
 ### Testing Procedure:
- 
-On you go to the homepage 
-On the split page, which can be accessed right after logging into Cracking the Resume, you will see the page “split” into two sections, each containing a single button. On the left side of the page is “View your resume” and on the right side of the page is “View Other’s Resume”. Click on the button that is on the left side of the page that says “View your resume” and you will be taken to the accounts page that displays your resume on the left side and the comments on the right side. You will see a textfield under the resume. Type in some comment and then click on the green button right under the textfield that says “Post Comment”.
+
+* After you sign up from the previous use case, you will be redirected to the homepage to log in. You will login with your username and password located on the light side of the page. Once you log in, you will directed to the split page. 
+* On the split page, which can be accessed right after logging into Cracking the Resume, you will see the page “split” into two sections, each containing a single button. 
+* On the left side of the page is “View your resume” and on the right side of the page is “View Other’s Resume”. 
+* Click on the button that is on the left side of the page that says “View your resume” and you will be taken to the accounts page that displays your resume on the left side and the comments on the right side. 
+* You will see a textfield under the resume. Type in some comment and then click on the green button right under the textfield that says “Post Comment”.
 
 ### Expected Outcome: 
 
