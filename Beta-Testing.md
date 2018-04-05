@@ -6,15 +6,15 @@ As a user of Cracking The Resume, I can go to https://reschk.me and click on the
 
 Like/dislike: 
 
-As a reviewer, on the resumeViewing page, I can view other resumes and click on a resume of my choice and upvote or downvote the resume by clicking on the thumbs up or thumbs down button located on the right side of the resume above the comment section.
+As a reviewer of Cracking The Resume, on the resumeViewing page, I can view other resumes and click on a resume of my choice and upvote or downvote the resume by clicking on the thumbs up or thumbs down button located on the right side of the resume above the comment section.
 
 Comment: 
 
-As a reviewer, on the resumeViewing page (the page you can see other users resumes), I can view other resumes and click on a resume of my choice and comment on a resume by clicking on the text box on the right side of the resume and typing my comment and clicking on the Post Comment button below the text box to post my comment which will show up above the text box.
+As a reviewer of Cracking The Resume, on the resumeViewing page (the page you can see other users resumes), I can view other resumes and click on a resume of my choice and comment on a resume by clicking on the text box on the right side of the resume and typing my comment and clicking on the Post Comment button below the text box to post my comment which will show up above the text box.
 
 View your own resume: 
 
-As a user, I will click on “View your resume” on the left side of the split page to go to my account page. From here I will be able to view my own resume, see the amount of upvotes or downvotes other users have given me, and also view the comments that other users have given me based on my resume. 
+As a user of Cracking The Resume, I will click on “View your resume” on the left side of the split page to go to my account page. From here I will be able to view my own resume, see the amount of upvotes or downvotes other users have given me, and also view the comments that other users have given me based on my resume. 
 
 ## TESTING PROCEDURE (Use case 1): 
 
