@@ -2,23 +2,24 @@
 
 Registration:
 
-
 As a user of Cracking The Resume, I can go to https://reschk.me and click on the Sign Up button located on the right side of the home page which will redirect me to a form page where I will fill out my First name, Last name, valid email address, username, password, major, job status, upload a valid resume (in PNG format only) and click the Sign Up button to create an account. 
 
 Like/dislike: 
 
-
 As a reviewer, on the resumeViewing page, I can view other resumes and click on a resume of my choice and upvote or downvote the resume by clicking on the thumbs up or thumbs down button located on the right side of the resume above the comment section.
 
 Comment: 
+
 As a reviewer, on the resumeViewing page, I can view other resumes and click on a resume of my choice and comment on a resume by clicking on the text box on the right side of the resume and typing my comment and clicking on the Post Comment button below the text box to post my comment which will show up above the text box.
 
 View your own resume: 
+
 As a user, I will click on “View your resume” on the split page to go to my account page. From here I will be able to view my own resume, see the amount of upvotes or downvotes other users have given me, and also view the comments that other users have given me based on my resume. 
 
 **TESTING PROCEDURE (Use case 1): **
 
 Target: 
+
 The target is to test the registration feature of creating a user account for Cracking the Resume web application.
 Testing Procedure: On the Cracking the Resume homepage, locate and click on the “Sign Up” button located on the right side of the page, under the login section. The button will appear as a rectangular box with the words “Sign Up” in it. Upon clicking this button, you will be taken you to a different page that contains a form for the user to fill out his/her information. In this sign up page, fill out and complete every single input field and click the sign up button on the bottom of the form.
 Expected Outcome: After following the testing procedure, the page should now show in big text: “Congratulations, you have signed up for Cracking The Resume” in addition to a button that says “Log In” right under the text. Verify that you are on this page which means that you have successfully created an account for Cracking The Resume. 
@@ -26,6 +27,7 @@ Expected Outcome: After following the testing procedure, the page should now sho
 **TESTING PROCEDURE (Use case 2): **
 
 Target: 
+
 The target is to test the commenting system on Cracking the Resume web application. 
 Testing Procedure: On you go to the homepage 
 On the split page, which can be accessed right after logging into Cracking the Resume, you will see the page “split” into two sections, each containing a single button. On the left side of the page is “View your resume” and on the right side of the page is “View Other’s Resume”. Click on the button that is on the left side of the page that says “View your resume” and you will be taken to the accounts page that displays your resume on the left side and the comments on the right side. You will see a textfield under the resume. Type in some comment and then click on the green button right under the textfield that says “Post Comment”.
