@@ -16,7 +16,7 @@ View your own resume:
 
 As a user of Cracking The Resume, I will click on “View your resume” on the left side of the split page to go to my account page. From here I will be able to view my own resume, see the amount of upvotes or downvotes other users have given me, and also view the comments that other users have given me based on my resume. 
 
-## TESTING PROCEDURE (Use case 1): 
+## TESTING PROCEDURE (Use case 1: Registration): 
 
 ### Target: 
 
@@ -34,7 +34,7 @@ The target is to test the registration feature of creating a user account for Cr
 
 After following the testing procedure, the page should now show in big text: “Congratulations, you have signed up for Cracking The Resume” in addition to a button that says “Log In” right under the text. Verify that you are on this page which means that you have successfully created an account for Cracking The Resume. 
 
-## TESTING PROCEDURE (Use case 2):
+## TESTING PROCEDURE (Use case 2: Comments):
 
 ### Target: 
 The target is to test the commenting system on Cracking the Resume web application. 
