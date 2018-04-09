@@ -2,7 +2,7 @@
 
 Registration:
 
-As a user of Cracking The Resume, I can go to https://reschk.me and click on the Sign Up button located on the right side of the home page which will redirect me to a form page where I will fill out my First name, Last name, valid email address, username, password, major, job status, upload a valid resume (in PNG format only) and click the Sign Up button to create an account. 
+As a user of Cracking The Resume, I can go to https://reschk.me and click on the Sign Up button located on the right side of the home page which will direct me to a sign up page where I will fill out my First name, Last name, valid email address, username, password, major, job status, upload a valid resume (in PNG format only) and click the Sign Up button to create an account. 
 
 Comment: 
 
@@ -22,7 +22,6 @@ As a user of Cracking The Resume, I will click on “View your resume” on the 
 
 The target is to test the registration feature of creating a user account for Cracking the Resume web application.
 
-
 ### Testing Procedure:
 
 * On the Cracking the Resume homepage, locate and click on the “Sign Up” button located on the right side of the page, under the login section. 
@@ -32,7 +31,7 @@ The target is to test the registration feature of creating a user account for Cr
 
 ### Expected Outcome: 
 
-After following the testing procedure, the page should now show in big text: “Congratulations, you have signed up for Cracking The Resume” in addition to a button that says “Log In” right under the text. Verify that you are on this page which means that you have successfully created an account for Cracking The Resume. 
+After following the testing procedure to sign up for a page, the page should now show in big text: “Congratulations, you have signed up for Cracking The Resume” in addition to a button that says “Log In” right under the text. Verify that you are on this page which means that you have successfully created an account for Cracking The Resume. 
 
 ## TESTING PROCEDURE (Use case 2 - Comments):
 
