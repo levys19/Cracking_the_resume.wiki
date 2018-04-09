@@ -41,11 +41,11 @@ The target is to test the commenting system on Cracking the Resume web applicati
 
 ### Testing Procedure:
 
-* After you sign up from the previous use case, you will be redirected to the homepage to log in. You will login with your username and password located on the light side of the page. Once you log in, you will directed to the split page. 
+* After you sign up from the previous use case, you will be redirected to the homepage to log in. You will login with your username and password located on the right side of the page. Once you log in, you will be directed to the split page. 
 * On the split page, which can be accessed right after logging into Cracking the Resume, you will see the page “split” into two sections, each containing a single button. 
-* On the left side of the page is “View your resume” and on the right side of the page is “View Other’s Resume”. 
+* On the left side of the page is “View your resume” button and on the right side of the page is “View Other’s Resume” button. 
 * Click on the button that is on the left side of the page that says “View your resume” and you will be taken to the accounts page that displays your resume on the left side and the comments on the right side. 
-* You will see a textfield under the resume. Type in some comment and then click on the green button right under the textfield that says “Post Comment”.
+* You will see a textfield under the resume. Type in some comment and then click on the purple button right under the textfield that says “Post Comment”.
 
 ### Expected Outcome: 
 
