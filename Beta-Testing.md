@@ -2,7 +2,7 @@
 
 Registration:
 
-As a user of Cracking the Resume, I can go to https://reschk.me and click on the Sign Up button located on the right side of the home page which will direct me to a sign up page where I will fill out my First name, Last name, valid email address, username, password, major, job status, upload a valid resume (in PNG format only) and click the Sign Up button to create an account. 
+As a user of Cracking the Resume, I can go to https://reschk.me and click on the Sign Up button located on the right side of the home page which will direct me to a sign up page where I will fill out my First name, Last name, valid email address, username, password, major, job status, upload a valid resume (in pdf format only) and click the Sign Up button to create an account. 
 
 Comment: 
 
@@ -27,6 +27,7 @@ The target is to test the registration feature of creating a user account for Cr
 * On the Cracking the Resume homepage, locate and click on the “Sign Up” button located on the right side of the page, under the login section. 
 * The button will appear as a rectangular box with the words “Sign Up” in it.
 * Upon clicking this button, you will be taken to a different page that contains a form for the user to fill out his/her information. 
+* When you upload your resume, make sure it is in pdf format. 
 * In this sign up page, fill out and complete every single input field and click the sign up button on the bottom of the form.
 
 ### Expected Outcome: 
